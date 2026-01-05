@@ -1,0 +1,48 @@
+# =====================
+# OS / Editor
+# =====================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =====================
+# Node / NPM
+# =====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =====================
+# Environment variables
+# =====================
+.env
+.env.local
+.env.*.local
+
+# =====================
+# Backend build / logs
+# =====================
+backend/dist/
+backend/build/
+backend/logs/
+backend/*.log
+
+# =====================
+# Frontend build
+# =====================
+frontend/build/
+frontend/dist/
+
+# =====================
+# Testing
+# =====================
+coverage/
+
+# =====================
+# Misc
+# =====================
+*.pem
+*.key
